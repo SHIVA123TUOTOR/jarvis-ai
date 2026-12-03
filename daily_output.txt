@@ -1,40 +1,30 @@
-Here are a few quick formats you can use. 
+Here are three quick formats you can use, depending on your context. 
 
-If you want me to write one for you, **paste your rough notes or key points below**, and I’ll format it instantly!
-
----
-
-### Option 1: Quick Team/Project Standup (Most Popular)
-📅 **Daily Update – [Date]**
-
-* 🟢 **Completed Yesterday:** 
-  * [Task 1]
-  * [Task 2]
-* 🟡 **Today’s Focus:** 
-  * [Priority 1]
-  * [Priority 2]
-* 🔴 **Blockers / Help Needed:** 
-  * [None / Brief description of issue]
+### Option 1: Team / Project Update (Agile / Standup Style)
+📅 **Daily Update — [Date]**
+* ✅ **Completed Yesterday:** [Key task completed], [Bug fixed/Document finalized]
+* 🎯 **Today’s Focus:** [Primary goal], [Secondary task]
+* 🚧 **Blockers:** [Any impediments or "None"]
+* 📣 **Notes/Shoutouts:** [Quick updates or team mentions]
 
 ---
 
-### Option 2: Executive / High-Level Brief
-📊 **Daily Briefing – [Date]**
-
-* **Headline:** [1-sentence summary of the day's main event or status]
-* **Key Wins:** [1–2 major achievements]
-* **Metrics Update:** [Key number, sales, or progress percentage]
-* **Action Required:** [Decision needed from leadership/management, if any]
-
----
-
-### Option 3: Personal Productivity Summary
-📝 **Daily Focus – [Date]**
-
-* 🎯 **Top 3 Priorities:** 1. [Task] | 2. [Task] | 3. [Task]
-* ⏰ **Key Meetings:** [Time - Person/Topic]
-* 📌 **Quick Note/Reminder:** [Important detail to keep in mind]
+### Option 2: Executive / Business Digest
+📊 **Daily Summary — [Date]**
+* 🚀 **Key Wins:** [Big achievement, closed deal, or milestone hit]
+* 📈 **Metrics Update:** [e.g., Revenue: $X | Traffic: +Y% | Support Tickets: Z]
+* ⚠️ **Attention Needed:** [Critical issue or upcoming risk]
+* 🔮 **Tomorrow's Priority:** [Top focus for the team]
 
 ---
 
-*Reply with your raw updates, and I'll generate your summary right away!*
+### Option 3: Personal Productivity Log
+🌟 **Quick Daily Recap**
+* **Top Win:** [Best thing that happened today]
+* **Tasks Cleared:** [Task 1], [Task 2], [Task 3]
+* **Carried Over:** [Task to do tomorrow]
+* **Energy/Mood:** ⚡⚡⚡⚡⚪ (4/5)
+
+***
+
+**Need a custom update written right now?** Just drop a few rough notes or bullet points below, and I will format them into a clean, professional summary for you!
