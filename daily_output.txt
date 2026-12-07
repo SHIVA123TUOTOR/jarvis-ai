@@ -1,43 +1,33 @@
-Here is a standard format for a **Quick Daily Update Summary**. 
+To give you the most accurate update, **what kind of summary are you looking for?** 
 
-If you meant a summary of **world news, tech updates, or financial markets**, or if you want me to write a summary based on **your own notes**, let me know!
-
----
-
-### **Daily Progress Report**
-**Date:** [Insert Date]  
-**Status:** 🟢 On Track / 🟡 At Risk / 🔴 Delayed
+Here are a few quick options—let me know which one you need, or paste your notes/data and I’ll summarize them for you!
 
 ---
 
-#### 📌 **Top 3 Highlights (Completed Today)**
-* **[Task/Project 1]:** Successfully launched/finished [Key Outcome].
-* **[Task/Project 2]:** Resolved issue with [Brief detail].
-* **[Task/Project 3]:** Held alignment meeting regarding [Topic]; agreed on next steps.
+### Option 1: Work / Project Daily Standup (Template)
+* **Date:** [Insert Date]
+* **Yesterday’s Accomplishments:**
+  * Completed [Task A]
+  * Finalized [Task B]
+* **Today’s Priorities:**
+  * Focus on [Task C]
+  * Review [Document/Code]
+* **Blockers/Risks:**
+  * Waiting on approval for [Project X]
 
 ---
 
-#### 🔄 **In Progress (Carried to Tomorrow)**
-* **[Project A]:** Drafting the final documentation (75% complete).
-* **[Project B]:** Awaiting feedback from [Team/Client] before proceeding.
+### Option 2: Executive Daily Summary (Template)
+* **Status:** 🟢 *On Track*
+* **Key Metric Today:** [e.g., Sales up 5% / 12 tickets resolved]
+* **Top Headline:** [Major announcement or milestone]
+* **Immediate Action Required:** [Decisions needed today]
 
 ---
 
-#### 🛑 **Blockers & Risks**
-* **Need Input:** Pending approval from [Person/Department] for [Resource/Budget].
-* **Technical Issue:** Minor bug found in [System]; IT is currently investigating.
-
----
-
-#### 🎯 **Focus for Tomorrow**
-1. Finalize and submit [Deliverable Name].
-2. Begin phase 2 of [Project Name].
-3. Follow up with [Client/Stakeholder].
-
----
+### Option 3: Real-Time World/Tech News Briefing
+*(If you are looking for today's news/market updates, just reply with **"World News"**, **"Tech News"**, or **"Market Update"** and I will pull the latest headlines for you.)*
 
 ***
 
-💡 **Want a customized version?** Reply with:
-1. **Raw Notes:** Paste your rough notes from today, and I will format them into a polished email/slack update.
-2. **News/Industry:** Ask for a daily summary of a specific topic (e.g., *"Summarize today's top tech news"*).
+**How would you like to proceed?**
