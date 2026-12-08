@@ -1,33 +1,41 @@
-To give you the most accurate update, **what kind of summary are you looking for?** 
+Here are three quick, ready-to-use formats for a daily update, depending on your needs. 
 
-Here are a few quick options—let me know which one you need, or paste your notes/data and I’ll summarize them for you!
-
----
-
-### Option 1: Work / Project Daily Standup (Template)
-* **Date:** [Insert Date]
-* **Yesterday’s Accomplishments:**
-  * Completed [Task A]
-  * Finalized [Task B]
-* **Today’s Priorities:**
-  * Focus on [Task C]
-  * Review [Document/Code]
-* **Blockers/Risks:**
-  * Waiting on approval for [Project X]
+If you want me to write one specifically for you, **paste your raw notes/tasks below, and I will summarize them!**
 
 ---
 
-### Option 2: Executive Daily Summary (Template)
-* **Status:** 🟢 *On Track*
-* **Key Metric Today:** [e.g., Sales up 5% / 12 tickets resolved]
-* **Top Headline:** [Major announcement or milestone]
-* **Immediate Action Required:** [Decisions needed today]
+### Option 1: Work / Project Standup (Most Popular)
+> 📅 **Daily Update — [Date]**
+> 
+> ✅ **Completed Yesterday/Today:**
+> * Finished [Task/Project 1]
+> * Resolved issue with [Task/System 2]
+> 
+> 🎯 **Focus for Today/Tomorrow:**
+> * Complete [Priority 1]
+> * Draft/Review [Priority 2]
+> 
+> 🚧 **Blockers / Need Help With:**
+> * Waiting on approval for [X] from [Name/Team]
 
 ---
 
-### Option 3: Real-Time World/Tech News Briefing
-*(If you are looking for today's news/market updates, just reply with **"World News"**, **"Tech News"**, or **"Market Update"** and I will pull the latest headlines for you.)*
+### Option 2: Executive / High-Level Team Summary
+> 📊 **Daily Digest — [Date]**
+> 
+> * **Top Highlight:** [Major win, milestone, or completed deliverable]
+> * **Key Metric:** [e.g., Sales +5%, Project is 80% complete, 3 tickets open]
+> * **Action Item Needed:** [Decisions required from leadership/stakeholders]
 
-***
+---
 
-**How would you like to proceed?**
+### Option 3: Quick Personal Productivity Update
+> 📝 **Daily Recap — [Date]**
+> 
+> * **Wins:** [1-2 things accomplished]
+> * **Pending:** [1 key thing carrying over]
+> * **Note for Tomorrow:** [Single most important focus]
+
+---
+
+**Would you like me to populate one of these templates with specific info for you?** Just drop in what you did today!
