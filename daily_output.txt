@@ -1,33 +1,33 @@
-Here is a clean, easy-to-use template for a **Daily Update / Status Summary**:
+To give you the exact daily update you need, let me know which type you're looking for! 
+
+Here are the most common options:
 
 ---
 
-### **Daily Update – [Date]**
-
-**Status:** 🟢 On Track | 🟡 At Risk | 🔴 Delayed  
-**Focus:** [Main goal or theme for the day]
-
-#### **Key Accomplishments Today**
-*   **[Task/Project 1]:** Completed [brief description/outcome].
-*   **[Task/Project 2]:** Milestone reached or progress made on [details].
-*   **[Task/Project 3]:** Resolved [issue/bug/email].
-
-#### **In Progress / Focus for Tomorrow**
-*   [ ] **[Task 1]:** High priority item to tackle next.
-*   [ ] **[Task 2]:** Ongoing work continuing tomorrow.
-*   [ ] **[Task 3]:** Upcoming meeting/review planned.
-
-#### **Blockers / Risks**
-*   **[Blocker 1]:** Waiting on feedback from [Name/Team] regarding [Topic]. *(Or "None at this time.")*
+### Option 1: Work / Project Standup Update Template
+> **📅 Date:** [Today's Date]  
+> **✅ Completed Today:**
+> - [Task 1]
+> - [Task 2]
+> 
+> **🔄 In Progress:**
+> - [Task 3 - Target completion: Tomorrow]
+> 
+> **🛑 Blockers / Risks:**
+> - [None / Waiting on response from X]
+> 
+> **🎯 Next Up:**
+> - [Priority task for tomorrow]
 
 ---
 
-***
+### Option 2: Today's Tech & AI Highlights (Sample)
+* **AI Advancements:** New open-source models released focusing on faster on-device processing.
+* **Tech Markets:** Tech sector showing steady movement ahead of upcoming quarterly earnings.
+* **Cybersecurity Alert:** Critical patch released for major web browsers—update recommended.
 
-### 💡 Would you like a different type of summary?
-If you were looking for something else, let me know! I can instantly generate:
-1. **World / Tech / Market News** summary for today.
-2. **Meeting Notes** condensed into key action items.
-3. **Personal Productivity** daily recap. 
+---
 
-*Just tell me the topic or paste your raw notes, and I'll summarize it for you!*
+### How would you like me to tailor this?
+1. **Work/Project Update:** Paste your rough notes, and I will format them into a polished email or Slack message.
+2. **News Briefing:** Tell me your topics of interest (e.g., *World News, Finance, Tech, Crypto, Sports*), and I’ll compile today's top headlines.
