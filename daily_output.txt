@@ -1,33 +1,28 @@
-To give you the exact daily update you need, let me know which type you're looking for! 
-
-Here are the most common options:
+Since you didn't specify a topic, here are a few ways I can help you with a daily update:
 
 ---
 
-### Option 1: Work / Project Standup Update Template
-> **📅 Date:** [Today's Date]  
-> **✅ Completed Today:**
-> - [Task 1]
-> - [Task 2]
-> 
-> **🔄 In Progress:**
-> - [Task 3 - Target completion: Tomorrow]
-> 
-> **🛑 Blockers / Risks:**
-> - [None / Waiting on response from X]
-> 
-> **🎯 Next Up:**
-> - [Priority task for tomorrow]
+### Option 1: Team / Work Daily Standup (Template)
+**Date:** [Today's Date]  
+* **Completed Yesterday:** 
+  * [Key task 1 finished]
+  * [Key task 2 finished]
+* **In Progress Today:**
+  * [Primary focus area]
+  * [Secondary priority]
+* **Blockers / Needs Support:** 
+  * [None / Description of issue]
 
 ---
 
-### Option 2: Today's Tech & AI Highlights (Sample)
-* **AI Advancements:** New open-source models released focusing on faster on-device processing.
-* **Tech Markets:** Tech sector showing steady movement ahead of upcoming quarterly earnings.
-* **Cybersecurity Alert:** Critical patch released for major web browsers—update recommended.
+### Option 2: Executive Briefing (Template)
+* **Top Line:** Project is [On Track / At Risk]. 
+* **Key Win:** [Major milestone or achievement].
+* **Critical Focus:** [Main objective for the day].
+* **Action Required:** [Any decision needed from leadership].
 
 ---
 
-### How would you like me to tailor this?
-1. **Work/Project Update:** Paste your rough notes, and I will format them into a polished email or Slack message.
-2. **News Briefing:** Tell me your topics of interest (e.g., *World News, Finance, Tech, Crypto, Sports*), and I’ll compile today's top headlines.
+### How would you like to proceed?
+1. **Paste your raw notes/bullets**, and I will clean them up into a professional update.
+2. **Tell me a specific industry/topic** (e.g., Tech news, Stock market, World events), and I'll generate a quick news summary for today.
