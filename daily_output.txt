@@ -1,32 +1,42 @@
-Here are a few quick formats depending on what you need. 
+Here are a few quick daily update formats depending on your needs. 
 
-### Option 1: Standard Work / Project Update
-**Date:** [Insert Date]
+### Option 1: Standard / Standup Format (Best for Slack, Teams, or Agile)
 
-* **Key Accomplishments (Yesterday):**
-  * Completed [Task A].
-  * Finalized draft for [Task B].
-* **Today’s Focus:**
-  * Launching [Task C].
-  * Meeting with [Name/Team] regarding [Topic].
-* **Blockers / Needs:**
-  * Waiting on approval for [Item] from [Person].
+📅 **Daily Update — [Date]**
 
----
-
-### Option 2: Agile / Scrum Standup
-* **Done:** [Item 1], [Item 2]
-* **Doing:** [Item 3], [Item 4]
-* **Blockers:** None *(or specify)*
+* **Yesterday's Progress:**
+  * Completed draft for [Project/Task Name].
+  * Met with [Team/Client] to finalize [Deliverable/Goal].
+* **Today's Focus:**
+  * Reviewing feedback on [Task Name].
+  * Pushing [Feature/Document] to final approval.
+* **Blockers / Risks:**
+  * 🛑 Waiting on approval for [Budget/Access/File] from [Name/Department].
 
 ---
 
-### Option 3: High-Level Executive Summary
-* **Status:** 🟢 On Track / 🟡 At Risk / 🔴 Delayed
-* **Top Win:** [Major achievement or milestone reached]
-* **Current Priority:** [Main focus for today]
-* **Key Action Item Needed:** [Decisions or sign-offs required]
+### Option 2: Executive Summary (Best for Leadership or Clients)
 
-***
+📈 **Project Status Update — [Date]**
+* **Overall Status:** 🟢 On Track / 🟡 At Risk / 🔴 Delayed
 
-**Need a custom summary?** Paste your raw notes, messy bullet points, or list of tasks here, and I will instantly clean them up into a professional update for you!
+* **Key Highlights:**
+  * Hit milestone: [Achieved goal or milestone].
+  * Onboarded [Client/New Hire/Tool].
+* **Next Steps:**
+  * Finalizing [Deliverable] by EOD [Day].
+* **Needs Attention:**
+  * Decision needed on [Topic/Issue] by [Date].
+
+---
+
+### Option 3: Quick & Casual (Best for a fast team check-in)
+
+**Quick Update for [Date]:**
+* **Done:** [Task 1], [Task 2]
+* **Doing:** [Task 3]
+* **Need:** [Help needed / Information from someone]
+
+---
+
+**Would you like me to fill one of these out for you?** Just drop in a few rough notes or bullet points about what you did today, and I'll polish it into a clean update!
