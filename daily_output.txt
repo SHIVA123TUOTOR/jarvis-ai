@@ -1,42 +1,32 @@
-Here are a few quick daily update formats depending on your needs. 
+To give you the exact summary you need, could you specify what topic or context this is for? 
 
-### Option 1: Standard / Standup Format (Best for Slack, Teams, or Agile)
-
-📅 **Daily Update — [Date]**
-
-* **Yesterday's Progress:**
-  * Completed draft for [Project/Task Name].
-  * Met with [Team/Client] to finalize [Deliverable/Goal].
-* **Today's Focus:**
-  * Reviewing feedback on [Task Name].
-  * Pushing [Feature/Document] to final approval.
-* **Blockers / Risks:**
-  * 🛑 Waiting on approval for [Budget/Access/File] from [Name/Department].
+Here are a few quick ways I can help you right now:
 
 ---
 
-### Option 2: Executive Summary (Best for Leadership or Clients)
-
-📈 **Project Status Update — [Date]**
-* **Overall Status:** 🟢 On Track / 🟡 At Risk / 🔴 Delayed
-
-* **Key Highlights:**
-  * Hit milestone: [Achieved goal or milestone].
-  * Onboarded [Client/New Hire/Tool].
-* **Next Steps:**
-  * Finalizing [Deliverable] by EOD [Day].
-* **Needs Attention:**
-  * Decision needed on [Topic/Issue] by [Date].
+### Option 1: Work / Standup Template (Fill in the blanks)
+> **📅 Daily Update – [Date]**
+> * **✅ Completed Yesterday:** [Task 1], [Task 2]
+> * **🎯 Focus Today:** [Task 1], [Task 2]
+> * **🚧 Blockers / Risks:** [None / Detail issue]
+> * **📌 Notes:** [Any quick heads-up for the team]
 
 ---
 
-### Option 3: Quick & Casual (Best for a fast team check-in)
-
-**Quick Update for [Date]:**
-* **Done:** [Task 1], [Task 2]
-* **Doing:** [Task 3]
-* **Need:** [Help needed / Information from someone]
+### Option 2: Executive / Team Project Summary Template
+> **📊 Daily Project Briefing – [Date]**
+> * **Key Highlight:** [Major win or milestone reached today]
+> * **Metrics & Progress:** [e.g., Project is 75% complete / On track]
+> * **Critical Action Items:** [Top priority for the team today]
+> * **Needs Attention:** [Decisions required or potential delays]
 
 ---
 
-**Would you like me to fill one of these out for you?** Just drop in a few rough notes or bullet points about what you did today, and I'll polish it into a clean update!
+### Option 3: News / Market Digest
+If you want a summary of **today's actual news or trends**, let me know which area interests you:
+1. **World & General News**
+2. **Tech & AI Industry Updates**
+3. **Financial Markets & Economy**
+4. **Custom Text:** *(Paste raw notes or articles here, and I will summarize them instantly into bullet points)* 
+
+How would you like to proceed?
