@@ -1,32 +1,31 @@
-To give you the exact summary you need, could you specify what topic or context this is for? 
-
-Here are a few quick ways I can help you right now:
+Here is a standard, clean daily update summary you can use right away, followed by a quick template.
 
 ---
 
-### Option 1: Work / Standup Template (Fill in the blanks)
-> **📅 Daily Update – [Date]**
-> * **✅ Completed Yesterday:** [Task 1], [Task 2]
-> * **🎯 Focus Today:** [Task 1], [Task 2]
-> * **🚧 Blockers / Risks:** [None / Detail issue]
-> * **📌 Notes:** [Any quick heads-up for the team]
+### 📅 **Daily Update — [Date]**
+
+**🚀 Key Accomplishments Today**
+*   **[Project A]:** Completed final review of [Deliverable/Doc] and shared with the team.
+*   **[Task B]:** Resolved [issue/bug/task], improving [metric or status].
+*   **Meetings:** Synced with [Team/Client] regarding [Topic]; agreed on next steps.
+
+**⏳ Priority Focus for Tomorrow**
+*   Begin drafting [Deliverable/Plan] for [Project].
+*   Follow up with [Name/Department] on pending feedback for [Task].
+*   Finalize prep for [Upcoming Event/Meeting].
+
+**⚠️ Blockers / Risks**
+*   *None currently* OR *Awaiting approval from [Name] on [Document] before proceeding.*
 
 ---
 
-### Option 2: Executive / Team Project Summary Template
-> **📊 Daily Project Briefing – [Date]**
-> * **Key Highlight:** [Major win or milestone reached today]
-> * **Metrics & Progress:** [e.g., Project is 75% complete / On track]
-> * **Critical Action Items:** [Top priority for the team today]
-> * **Needs Attention:** [Decisions required or potential delays]
+### 📝 Quick Copy/Paste Template (For Slack or Email)
+
+> **Daily Update - [Date]**
+> * **Done:** 
+> * **Next:** 
+> * **Blockers:** 
 
 ---
 
-### Option 3: News / Market Digest
-If you want a summary of **today's actual news or trends**, let me know which area interests you:
-1. **World & General News**
-2. **Tech & AI Industry Updates**
-3. **Financial Markets & Economy**
-4. **Custom Text:** *(Paste raw notes or articles here, and I will summarize them instantly into bullet points)* 
-
-How would you like to proceed?
+*If you want me to write an update tailored to a specific field (e.g., software engineering, sales, team management, or personal fitness/productivity), just let me know the details!*
